@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>K-Beauty Daily Picks · Extra 5% OFF Olive Young Global (NANIMO2026)</title>
+  <meta name="description" content="Curated Olive Young Global #1 K-Beauty picks as seen on YouTube Shorts & Instagram. Use official reward code NANIMO2026 for an extra 5% OFF at checkout." />
+  <meta property="og:title" content="K-Beauty Daily Picks · Extra 5% OFF Olive Young Global" />
+  <meta property="og:description" content="Tap to copy official reward code NANIMO2026 and shop Korea's #1 glass-skin skincare picks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Noto+Sans+JP:wght@500;700&family=Noto+Sans+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: rgba(255, 255, 255, 0.055);
+      --card-border: rgba(255, 255, 255, 0.11);
+      --lime: #a3e635;
+      --lime-dark: #15210a;
+      --rose: #fb7185;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans JP', 'Noto Sans KR', -apple-system, sans-serif;
+      background:
+        radial-gradient(600px circle at 15% 10%, rgba(163, 230, 53, 0.14), transparent 55%),
+        radial-gradient(500px circle at 85% 25%, rgba(251, 113, 133, 0.14), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 0 16px 80px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 560px; margin: 0 auto; }
+
+    /* Sticky Top Coupon Bar */
+    .sticky-coupon {
+      position: sticky; top: 10px; z-index: 50;
+      margin-top: 12px;
+      background: rgba(12, 19, 34, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(163, 230, 53, 0.55);
+      border-radius: 999px;
+      padding: 8px 10px 8px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+    .sticky-coupon .label { font-size: 13px; font-weight: 700; color: #e2e8f0; }
+    .sticky-coupon .code-highlight { color: var(--lime); font-weight: 800; letter-spacing: 0.5px; }
+    .btn-copy-mini {
+      background: var(--lime); color: var(--lime-dark);
+      border: none; border-radius: 999px;
+      padding: 8px 14px; font-size: 12px; font-weight: 800;
+      cursor: pointer; white-space: nowrap; transition: transform 0.15s ease;
+    }
+    .btn-copy-mini:active { transform: scale(0.95); }
+
+    /* Header & Lang Switch */
+    .topbar {
+      display: flex; justify-content: flex-end; gap: 6px; margin-top: 16px;
+    }
+    .lang-btn {
+      background: var(--card); border: 1px solid var(--card-border); color: var(--muted);
+      border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .lang-btn.active { background: #fff; color: #0f172a; border-color: #fff; }
+
+    .hero { text-align: center; padding: 18px 8px 22px; }
+    .avatar {
+      width: 78px; height: 78px; margin: 0 auto 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #a3e635, #38bdf8, #fb7185);
+      padding: 3px; display: flex; align-items: center; justify-content: center;
+    }
+    .avatar-inner {
+      width: 100%; height: 100%; border-radius: 50%; background: #0f172a;
+      display: flex; align-items: center; justify-content: center; font-size: 32px;
+    }
+    .hero h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.4px; margin-bottom: 6px; }
+    .hero p { font-size: 14px; color: var(--muted); line-height: 1.5; max-width: 420px; margin: 0 auto 14px; }
+    .socials { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+    .social-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 14px; border-radius: 999px;
+      background: var(--card); border: 1px solid var(--card-border);
+      color: var(--text); text-decoration: none; font-size: 12px; font-weight: 700;
+    }
+    .social-pill:hover { border-color: var(--lime); }
+
+    /* Giant Coupon Ticket */
+    .ticket {
+      position: relative;
+      background: linear-gradient(135deg, #f7fee7, #ecfccb);
+      color: #0f172a;
+      border-radius: 26px;
+      padding: 20px 20px 18px;
+      margin: 6px 0 22px;
+      border: 2px solid var(--lime);
+      box-shadow: 0 14px 36px rgba(163, 230, 53, 0.16);
+      text-align: center;
+    }
+    .ticket-top { font-size: 11px; font-weight: 800; letter-spacing: 1.2px; color: #3f6212; text-transform: uppercase; }
+    .ticket-big { font-size: 30px; font-weight: 800; margin: 4px 0 10px; letter-spacing: -0.6px; }
+    .ticket-code-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #0f172a; color: var(--lime);
+      border-radius: 16px; padding: 12px 14px 12px 18px;
+    }
+    .ticket-code { font-size: 22px; font-weight: 800; letter-spacing: 1.5px; }
+    .ticket-cta {
+      background: var(--lime); color: #0f172a; border: none; border-radius: 12px;
+      padding: 10px 16px; font-size: 13px; font-weight: 800; cursor: pointer;
+    }
+    .ticket-note { font-size: 12px; color: #365314; margin-top: 10px; font-weight: 600; }
+
+    /* Category Filter Tabs */
+    .tabs {
+      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      background: var(--card); border: 1px solid var(--card-border); color: #cbd5e1;
+      border-radius: 999px; padding: 8px 15px; font-size: 13px; font-weight: 700;
+      cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+    }
+    .tab.active { background: var(--lime); color: #0f172a; border-color: var(--lime); }
+
+    /* Product Cards */
+    .grid { display: flex; flex-direction: column; gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex; flex-direction: column; gap: 12px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: rgba(163, 230, 53, 0.45); }
+    .card-head { display: flex; gap: 14px; align-items: center; }
+    .thumb {
+      width: 78px; height: 78px; flex-shrink: 0; border-radius: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 34px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .meta { flex: 1; min-width: 0; }
+    .badge-row { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+    .pill {
+      font-size: 10px; font-weight: 800; letter-spacing: 0.6px;
+      padding: 3px 8px; border-radius: 999px;
+      background: rgba(163, 230, 53, 0.16); color: var(--lime);
+    }
+    .rating { font-size: 12px; color: #fde047; font-weight: 700; }
+    .title { font-size: 16px; font-weight: 800; line-height: 1.3; margin-bottom: 4px; }
+    .compare { font-size: 12px; font-weight: 700; color: #fda4af; }
+    .desc { font-size: 13px; color: #cbd5e1; line-height: 1.5; }
+    .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .price-box { display: flex; flex-direction: column; }
+    .price-label { font-size: 11px; color: var(--muted); }
+    .price-val { font-size: 18px; font-weight: 800; color: #fff; }
+    .btn-shop {
+      flex: 1; max-width: 280px;
+      background: linear-gradient(135deg, #a3e635, #84cc16);
+      color: #0f172a; border: none; border-radius: 14px;
+      padding: 12px 16px; font-size: 13px; font-weight: 800;
+      cursor: pointer; text-align: center;
+      box-shadow: 0 6px 18px rgba(163, 230, 53, 0.25);
+    }
+    .btn-shop:active { transform: scale(0.98); }
+
+    /* Disclosure Footer */
+    .footer {
+      margin-top: 28px; text-align: center; font-size: 11px; color: #64748b; line-height: 1.6;
+      padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(90px);
+      background: #0f172a; color: var(--lime); border: 1.5px solid var(--lime);
+      padding: 12px 20px; border-radius: 999px; font-size: 13px; font-weight: 800;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+      transition: transform 0.25s ease; z-index: 99; white-space: nowrap;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="sticky-coupon">
+      <div class="label">
+        <span id="stickyText">Olive Young 5% OFF:</span>
+        <span class="code-highlight" id="stickyCode">NANIMO2026</span>
+      </div>
+      <button class="btn-copy-mini" onclick="copyCodeOnly()" id="stickyBtn">COPY CODE</button>
+    </div>
+
+    <div class="topbar">
+      <button class="lang-btn active" onclick="setLang('en', this)">EN</button>
+      <button class="lang-btn" onclick="setLang('ja', this)">日本語</button>
+      <button class="lang-btn" onclick="setLang('ko', this)">한국어</button>
+    </div>
+
+    <header class="hero">
+      <div class="avatar"><div class="avatar-inner">✨</div></div>
+      <h1 id="brandTitle">K-Beauty Daily Picks</h1>
+      <p id="brandSub">Viral Seoul skincare &amp; Olive Young #1 bestsellers as seen on YouTube Shorts. Tap any pick to auto-copy our 5% OFF code &amp; shop globally.</p>
+      <div class="socials">
+        <a class="social-pill" id="ytLink" href="https://www.youtube.com/channel/UCrmjkG1545q7ru5SHl76pjQ" target="_blank" rel="noopener">▶ YouTube Shorts</a>
+        <a class="social-pill" id="igLink" href="https://www.instagram.com/nanimo2026/" target="_blank" rel="noopener">📷 @nanimo2026</a>
+      </div>
+    </header>
+
+    <section class="ticket">
+      <div class="ticket-top" id="ticketTop">OFFICIAL OLIVE YOUNG GLOBAL REWARD CODE</div>
+      <div class="ticket-big" id="ticketBig">EXTRA 5% OFF EVERY ORDER</div>
+      <div class="ticket-code-row">
+        <span class="ticket-code" id="ticketCode">NANIMO2026</span>
+        <button class="ticket-cta" onclick="copyAndShop()" id="ticketBtn">Copy &amp; Shop →</button>
+      </div>
+      <div class="ticket-note" id="ticketNote">Stacks on top of Olive Young sales · Worldwide express shipping</div>
+    </section>
+
+    <nav class="tabs" id="catTabs">
+      <button class="tab active" data-cat="all" onclick="setCat('all', this)">🔥 All Picks</button>
+      <button class="tab" data-cat="serum" onclick="setCat('serum', this)">💧 Glass-Skin Serum</button>
+      <button class="tab" data-cat="sun" onclick="setCat('sun', this)">☀️ Sun Care</button>
+      <button class="tab" data-cat="lip" onclick="setCat('lip', this)">🍓 Lip &amp; Tint</button>
+      <button class="tab" data-cat="dupe" onclick="setCat('dupe', this)">💎 Luxury Dupes</button>
+    </nav>
+
+    <main class="grid" id="productGrid"></main>
+
+    <footer class="footer">
+      <div id="disclosureText">
+        #ad #oliveyoungaffiliate @oliveyoung_global — Affiliate links included. Using code <strong>NANIMO2026</strong> gives you an extra 5% OFF and supports this channel at no extra cost to you.
+      </div>
+      <div style="margin-top:6px;" id="syncInfo">Powered by OPCT K-Beauty Auto-Sync</div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">✅ Code NANIMO2026 copied!</div>
+
+  <script src="products_data.js"></script>
+  <script>
+    let STATE = {
+      lang: 'en',
+      cat: 'all',
+      data: window.KBEAUTY_STORE_DATA || null
+    };
+
+    const I18N = {
+      en: {
+        stickyText: 'Olive Young 5% OFF:',
+        stickyBtn: 'COPY CODE',
+        brandSub: "Viral Seoul skincare & Olive Young #1 bestsellers as seen on YouTube Shorts. Tap any pick to auto-copy our 5% OFF code & shop globally.",
+        ticketTop: 'OFFICIAL OLIVE YOUNG GLOBAL REWARD CODE',
+        ticketBig: 'EXTRA 5% OFF EVERY ORDER',
+        ticketBtn: 'Copy & Shop →',
+        ticketNote: 'Stacks on top of Olive Young sales · Worldwide express shipping',
+        priceLabel: 'Olive Young Global',
+        shopBtn: 'Copy NANIMO2026 & Shop →',
+        toastCopy: '✅ Code NANIMO2026 copied! Paste at checkout.',
+        disclosure: '#ad #oliveyoungaffiliate @oliveyoung_global — Affiliate links included. Using code NANIMO2026 gives you an extra 5% OFF and supports this channel.'
+      },
+      ja: {
+        stickyText: 'オリヤン 5%OFF:',
+        stickyBtn: 'コードコピー',
+        brandSub: 'YouTubeショートで紹介した韓国オリーブヤング1位の名品コスメまとめ。ボタンを押すと5%OFFコードが自動コピーされ公式ショップへ移動します。',
+        ticketTop: 'オリーブヤング公式 リワードコード',
+        ticketBig: '全品さらに 5% OFF',
+        ticketBtn: 'コピーして購入 →',
+        ticketNote: 'セール価格にも併用OK · 韓国から日本へ公式直送',
+        priceLabel: 'オリーブヤング公式',
+        shopBtn: 'コードコピー＆公式ショップ →',
+        toastCopy: '✅ NANIMO2026 をコピーしました！決済画面で貼り付けてください。',
+        disclosure: '※プロモーション・アフィリエイトリンクを含みます (#PR #oliveyoungaffiliate @oliveyoung_global)。コード NANIMO2026 で5%OFFになります。'
+      },
+      ko: {
+        stickyText: '올리브영 글로벌 5% 할인:',
+        stickyBtn: '코드 복사',
+        brandSub: '유튜브 쇼츠·인스타에 소개된 올리브영 글로벌 인기 K-뷰티 큐레이션입니다. 버튼 클릭 시 NANIMO2026 코드가 자동 복사되고 공식 제휴 링크로 이동합니다.',
+        ticketTop: '올리브영 글로벌 공식 리워드 코드',
+        ticketBig: '전 품목 추가 5% 할인',
+        ticketBtn: '복사 후 바로가기 →',
+        ticketNote: '세일 상품 중복 할인 가능 · OPCT 쇼츠 공장 자동 동기화',
+        priceLabel: '올리브영 글로벌',
+        shopBtn: '코드 복사 & 바로가기 →',
+        toastCopy: '✅ NANIMO2026 복사 완료! 결제창에 붙여넣기 하세요.',
+        disclosure: '#ad #oliveyoungaffiliate @oliveyoung_global — 제휴 링크가 포함되어 있으며, 구매 시 대표님 계정으로 5~13% 달러 커미션이 적립됩니다.'
+      }
+    };
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    function copyToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    }
+
+    function copyCodeOnly() {
+      const code = (STATE.data && STATE.data.reward_code) || 'NANIMO2026';
+      copyToClipboard(code);
+      showToast(I18N[STATE.lang].toastCopy.replace('NANIMO2026', code));
+    }
+
+    function copyAndShop(url) {
+      const code = (STATE.data && STATE.data.reward_code) || 'NANIMO2026';
+      const target = url || (STATE.data && STATE.data.affiliate_url) || 'https://global.oliveyoung.com/if/rd?su=YZQGR7FA';
+      copyToClipboard(code);
+      showToast(I18N[STATE.lang].toastCopy.replace('NANIMO2026', code));
+      setTimeout(() => window.open(target, '_blank', 'noopener'), 220);
+    }
+
+    function setLang(lang, el) {
+      STATE.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      if (el) el.classList.add('active');
+      render();
+    }
+
+    function setCat(cat, el) {
+      STATE.cat = cat;
+      document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+      if (el) el.classList.add('active');
+      render();
+    }
+
+    function render() {
+      const tr = I18N[STATE.lang];
+      const d = STATE.data || { reward_code: 'NANIMO2026', affiliate_url: 'https://global.oliveyoung.com/if/rd?su=YZQGR7FA', products: [] };
+      const code = d.reward_code || 'NANIMO2026';
+
+      document.getElementById('stickyText').textContent = tr.stickyText;
+      document.getElementById('stickyCode').textContent = code;
+      document.getElementById('stickyBtn').textContent = tr.stickyBtn;
+      document.getElementById('brandSub').textContent = tr.brandSub;
+      document.getElementById('ticketTop').textContent = tr.ticketTop;
+      document.getElementById('ticketBig').textContent = tr.ticketBig;
+      document.getElementById('ticketCode').textContent = code;
+      document.getElementById('ticketBtn').textContent = tr.ticketBtn;
+      document.getElementById('ticketNote').textContent = tr.ticketNote;
+      document.getElementById('disclosureText').textContent = tr.disclosure.replace('NANIMO2026', code);
+      document.getElementById('syncInfo').textContent = `Updated ${d.updated_at || ''} · Powered by OPCT K-Beauty Auto-Sync`;
+
+      const list = (d.products || []).filter(p => STATE.cat === 'all' || p.category === STATE.cat || p.template === STATE.cat);
+      const grid = document.getElementById('productGrid');
+      grid.innerHTML = list.map(p => {
+        const compare = STATE.lang === 'ja' ? (p.compare_text_ja || p.compare_text_en) : p.compare_text_en;
+        const hook = STATE.lang === 'ja' ? (p.hook_ja || p.hook_en) : p.hook_en;
+        const thumbHtml = p.image_url
+          ? `<img src="${p.image_url}" alt="${p.name}" loading="lazy" onerror="this.parentElement.textContent='${p.emoji || '✨'}'" />`
+          : (p.emoji || '✨');
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div class="thumb">${thumbHtml}</div>
+              <div class="meta">
+                <div class="badge-row">
+                  <span class="pill">${p.badge || 'VIRAL PICK'}</span>
+                  <span class="rating">★ ${p.rating || '4.9'} (${p.reviews || '10k+'})</span>
+                </div>
+                <div class="title">${p.name}</div>
+                <div class="compare">${compare || ''}</div>
+              </div>
+            </div>
+            <div class="desc">${hook || ''}</div>
+            <div class="card-foot">
+              <div class="price-box">
+                <span class="price-label">${tr.priceLabel}</span>
+                <span class="price-val">${p.price_usd || '5% OFF'}</span>
+              </div>
+              <button class="btn-shop" onclick="copyAndShop('${(p.url || d.affiliate_url).replace(/'/g, '')}')">
+                ${tr.shopBtn.replace('NANIMO2026', code)}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('products.json?t=' + Date.now());
+        if (res.ok) STATE.data = await res.json();
+      } catch (e) {
+        // file:// local fallback uses products_data.js
+      }
+      render();
+    }
+    init();
+  </script>
+</body>
+</html>
