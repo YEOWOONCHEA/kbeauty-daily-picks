@@ -199,9 +199,12 @@
     </div>
 
     <div class="topbar">
-      <button class="lang-btn active" onclick="setLang('en', this)">EN</button>
-      <button class="lang-btn" onclick="setLang('ja', this)">日本語</button>
-      <button class="lang-btn" onclick="setLang('ko', this)">한국어</button>
+      <button class="lang-btn active" data-lang="en" onclick="setLang('en', this)">EN</button>
+      <button class="lang-btn" data-lang="ja" onclick="setLang('ja', this)">日本語</button>
+      <button class="lang-btn" data-lang="es" onclick="setLang('es', this)">ES</button>
+      <button class="lang-btn" data-lang="pt" onclick="setLang('pt', this)">PT</button>
+      <button class="lang-btn" data-lang="id" onclick="setLang('id', this)">ID</button>
+      <button class="lang-btn" data-lang="ko" onclick="setLang('ko', this)">한국어</button>
     </div>
 
     <header class="hero">
@@ -278,6 +281,45 @@
         shopBtn: 'コードコピー＆公式ショップ →',
         toastCopy: '✅ NANIMO2026 をコピーしました！決済画面で貼り付けてください。',
         disclosure: '※プロモーション・アフィリエイトリンクを含みます (#PR #oliveyoungaffiliate @oliveyoung_global)。コード NANIMO2026 で5%OFFになります。'
+      },
+      es: {
+        stickyText: 'Olive Young 5% DTO:',
+        stickyBtn: 'COPIAR CÓDIGO',
+        brandSub: 'Los favoritos virales de K-Beauty #1 en Olive Young vistos en Shorts. Toca cualquier producto para copiar el código de 5% DTO y comprar con envío global.',
+        ticketTop: 'CÓDIGO OFICIAL DE OLIVE YOUNG GLOBAL',
+        ticketBig: '5% EXTRA DE DESCUENTO',
+        ticketBtn: 'Copiar y Comprar →',
+        ticketNote: 'Acumulable con ofertas · Envío exprés internacional desde Seúl',
+        priceLabel: 'Olive Young Global',
+        shopBtn: 'Copiar NANIMO2026 y Comprar →',
+        toastCopy: '✅ ¡Código NANIMO2026 copiado! Pégalo al pagar.',
+        disclosure: '#ad #oliveyoungaffiliate @oliveyoung_global — Incluye enlaces de afiliado. Usa NANIMO2026 para 5% de descuento extra.'
+      },
+      pt: {
+        stickyText: 'Olive Young 5% OFF:',
+        stickyBtn: 'COPIAR CÓDIGO',
+        brandSub: 'Os queridinhos virais de K-Beauty #1 na Olive Young dos Shorts. Clique em qualquer item para copiar o cupom 5% OFF e comprar com envio global.',
+        ticketTop: 'CUPOM OFICIAL OLIVE YOUNG GLOBAL',
+        ticketBig: '5% OFF EXTRA EM TUDO',
+        ticketBtn: 'Copiar e Comprar →',
+        ticketNote: 'Acumula com promoções · Envio internacional direto da Coreia',
+        priceLabel: 'Olive Young Global',
+        shopBtn: 'Copiar NANIMO2026 e Comprar →',
+        toastCopy: '✅ Cupom NANIMO2026 copiado! Cole no checkout.',
+        disclosure: '#ad #oliveyoungaffiliate @oliveyoung_global — Contém links de afiliado. Use NANIMO2026 para 5% OFF extra.'
+      },
+      id: {
+        stickyText: 'Diskon 5% Olive Young:',
+        stickyBtn: 'SALIN KODE',
+        brandSub: 'Skincare Korea viral #1 di Olive Young dari YouTube Shorts. Klik produk apa saja untuk salin otomatis kode diskon 5% & belanja langsung.',
+        ticketTop: 'KODE REWARD RESMI OLIVE YOUNG GLOBAL',
+        ticketBig: 'EKSTRA DISKON 5% SEMUA PRODUK',
+        ticketBtn: 'Salin & Belanja →',
+        ticketNote: 'Bisa digabung promo sale · Pengiriman global langsung dari Seoul',
+        priceLabel: 'Olive Young Global',
+        shopBtn: 'Salin NANIMO2026 & Belanja →',
+        toastCopy: '✅ Kode NANIMO2026 disalin! Tempel saat checkout.',
+        disclosure: '#ad #oliveyoungaffiliate @oliveyoung_global — Berisi tautan afiliasi. Pakai kode NANIMO2026 untuk ekstra diskon 5%.'
       },
       ko: {
         stickyText: '올리브영 글로벌 5% 할인:',
@@ -395,6 +437,16 @@
       }).join('');
     }
 
+    function detectBrowserLang() {
+      const nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+      if (nav.startsWith('ja')) return 'ja';
+      if (nav.startsWith('es')) return 'es';
+      if (nav.startsWith('pt')) return 'pt';
+      if (nav.startsWith('id') || nav.startsWith('ms')) return 'id';
+      if (nav.startsWith('ko')) return 'ko';
+      return 'en';
+    }
+
     async function init() {
       try {
         const res = await fetch('products.json?t=' + Date.now());
@@ -402,6 +454,11 @@
       } catch (e) {
         // file:// local fallback uses products_data.js
       }
+      const autoLang = detectBrowserLang();
+      STATE.lang = autoLang;
+      document.querySelectorAll('.lang-btn').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-lang') === autoLang);
+      });
       render();
     }
     init();
